@@ -30,16 +30,16 @@
       <td width="62%" valign="top">
 
 ### About Me
-**Name:** [Your Name] | **Pronouns:** [Your Pronouns] | **Age:** [Age]
+**Name:** [test] | **Pronouns:** [test] | **Age:** [test]
 
 > [Write your intro here. Talk about your art, your Pony Town skins, or whatever you want people to know.]
 
 ---
 
 ### DNI & Boundaries
-* **DNI:** [Basic DNI / rude people / etc.]
-* **Whispers / Boops:** [Ask first / Open / Friends only]
-* **Friend Requests:** [Open / Only after talking]
+* **DNI:** [test]
+* **Whispers / Boops:** [test]
+* **Friend Requests:** [test]
 
       </td>
     </tr>
@@ -53,7 +53,7 @@
       <td width="900px">
 
 ### Fandoms, Interests & Links
-* **Main Fandoms:** [Fandom 1], [Fandom 2], [Fandom 3]
+* **Main Fandoms:** [test], [test], [test]
 * **Favorite Characters:** [Character / Ship names]
 * **Find Me Elsewhere:** [Site 1](Link) | [Site 2](Link)
 
